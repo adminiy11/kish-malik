@@ -1,0 +1,13 @@
+Thmanyah Serif Display, Thmanyah Sans
+خط ثمانية
+
+Copyright © Thmanyah Publishing and Distribution. All rights reserved.
+حقوق المؤلف محفوظة لشركة ثمانية للنشر والتوزيع.
+
+The fonts are used under the Thmanyah Font License:
+https://font.thmanyah.com/licenses
+
+They are not covered by the GPL, which applies to the app's own code. They may not
+be extracted from the app, modified or passed on.
+
+Thmanyah has no part in this app and does not endorse it.

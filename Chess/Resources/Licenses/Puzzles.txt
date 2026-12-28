@@ -1,0 +1,8 @@
+Puzzles: Lichess puzzle database, CC0
+
+The chess puzzles in this app are a selection from the Lichess puzzle database:
+https://database.lichess.org/#puzzles
+
+Lichess has released the database under the Creative Commons CC0 1.0 Universal
+Public Domain Dedication:
+https://creativecommons.org/publicdomain/zero/1.0/

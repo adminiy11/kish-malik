@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+DerivedData/
+xcuserdata/
+/Screenshots/
+# The licence of the Thmanyah fonts forbids uploading them anywhere.
+/Fonts/
+/Chess/Resources/Fonts/Thmanyah*

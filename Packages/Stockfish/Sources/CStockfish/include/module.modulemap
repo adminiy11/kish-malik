@@ -1,0 +1,5 @@
+module CStockfish {
+  header "multistockfish_light/stockfish_light.h"
+  textual header "multistockfish_light/sfapi.h"
+  export *
+}

@@ -1,0 +1,10 @@
+id,fen,moves,rating,themes
+rook,6k1/pp3ppp/8/3n4/8/8/r4PPP/3R2K1 b - - 0 1,d5c3 d1d8,1180,mateIn1 endgame
+twice,1r4k1/p4ppp/8/8/8/8/3Q1PPP/3R2K1 b - - 0 1,b8a8 d2d8 a8d8 d1d8,1520,mateIn2 sacrifice
+early,rnbqkbnr/pppp1ppp/8/4p3/8/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 2,g2g4 d8h4,600,mateIn1
+queen,r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3,g8f6 h5f7,700,mateIn1
+crown,6k1/p3Pppp/8/8/8/8/5PPP/6K1 b - - 0 1,a7a6 e7e8q,900,mateIn1 endgame
+knight,4k3/7p/2q5/4N3/8/8/5PPP/4R1K1 b - - 0 1,h7h6 e5c6,1600,discoveredAttack
+fork,q3k3/7p/8/3N4/8/8/5PPP/6K1 b - - 0 1,h7h6 d5c7 e8d7 c7a8,950,fork
+pin,4k3/7p/4q3/8/8/8/5PPP/3R1K2 b - - 0 1,h7h6 d1e1,900,pin
+skewer,q7/8/7p/3k4/8/8/5P1P/5BK1 b - - 0 1,h6h5 f1g2 d5c5 g2a8,1550,skewer
